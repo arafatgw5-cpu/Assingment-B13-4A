@@ -57,7 +57,32 @@
     <h3 id="emptyTitle" class="text-xl font-bold text-gray-700 mb-2"></h3>
     <p id="emptySub" class="text-gray-400 text-sm"></p>
 </div>
+<!-- JOB LIST -->
+<section>
+    <div id="jobs" class="flex flex-col gap-4">
 
+        <!-- CARD 1 -->
+        <div id="job-1" class="job-card bg-white p-4 rounded shadow">
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center">
+                <div>
+                    <h3 class="font-bold">Mobile First Corp</h3>
+                    <p>React Native Developer</p>
+                </div>
+                <div class="flex items-center gap-2 mt-2 sm:mt-0">
+                    <span class="status-badge hidden px-2 py-0.5 rounded text-sm"></span>
+                    <button onclick="deleteJob(1)">🗑</button>
+                </div>
+            </div>
+            <p class="text-sm text-gray-500 mt-2">Remote • Full-time • $130,000 - $175,000</p>
+            <p class="mt-2 text-sm">Build cross-platform mobile applications using React Native.</p>
+            <div class="flex flex-wrap gap-2 mt-2">
+                <button onclick="setStatus(1,'interview')" class="btn-interview px-3 py-1 border rounded transition-all duration-200">Interview</button>
+                <button onclick="setStatus(1,'rejected')"  class="btn-rejected px-3 py-1 border rounded transition-all duration-200">Rejected</button>
+            </div>
+        </div>
+
+    </div>
+</section>
 
 </section>
 
