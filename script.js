@@ -34,6 +34,8 @@ const badge= card.querySelector(".status-badge");
 const interviewBtn =card.querySelector(".btn-interview");
 const rejectedBtn =card.querySelector(".btn-rejected");
 console.log(badge,interviewBtn,rejectedBtn);
+
+
 function setStatus (id,status){
     const job= document.getElementById("job-"+id);
     const badge = job.querySelector("status-badge");
