@@ -28,3 +28,17 @@ document.getElementById("emptyTitle").textContent = "No jobs available"
 document.getElementById("emptySub").textContent = "Check back soon for new job opportunities"
 console.log("show")
 emptyState.classList.add("hidden");
+const card = document.getElementById("job-1")
+console.log("card");
+const badge= card.querySelector(".status-badge");
+const interviewBtn =card.querySelector(".btn-interview");
+const rejectedBtn =card.querySelector(".btn-rejected");
+console.log(badge,interviewBtn,rejectedBtn);
+function setStatus (id,status){
+    const job= document.getElementById("job-"+id);
+    const badge = job.querySelector("status-badge");
+    const interviewBtn=job.querySelector(".btn-interviewBtn");
+    const rejectBtn=job.querySelector(".btn-rejected")
+};
+    interviewBtn.className = "btn-interview px-3 py-1 border rounded transition-all duration-200 btn btn-dash btn-primary";
+    rejectedBtn.className = "btn-rejected px-3 py-1 border rounded transition-all duration-200 btn btn-dash btn-error";

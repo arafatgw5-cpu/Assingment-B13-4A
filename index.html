@@ -67,17 +67,18 @@
                 <div>
                     <h3 class="font-bold">Mobile First Corp</h3>
                     <p>React Native Developer</p>
+                     
                 </div>
                 <div class="flex items-center gap-2 mt-2 sm:mt-0">
-                    <span class="status-badge hidden px-2 py-0.5 rounded text-sm"></span>
                     <button onclick="deleteJob(1)">🗑</button>
                 </div>
             </div>
             <p class="text-sm text-gray-500 mt-2">Remote • Full-time • $130,000 - $175,000</p>
+            <span class="status-badge hidden px-2 py-0.5 rounded text-sm btn btn-outline btn-success">Not Applied</span>
             <p class="mt-2 text-sm">Build cross-platform mobile applications using React Native.</p>
             <div class="flex flex-wrap gap-2 mt-2">
-                <button onclick="setStatus(1,'interview')" class="btn-interview px-3 py-1 border rounded transition-all duration-200">Interview</button>
-                <button onclick="setStatus(1,'rejected')"  class="btn-rejected px-3 py-1 border rounded transition-all duration-200">Rejected</button>
+                <button onclick="setStatus(1,'interview')" class="btn-interview px-3 py-1 border rounded transition-all duration-200 btn btn-outline btn-accent">Interview</button>
+                <button onclick="setStatus(1,'rejected')"  class="btn-rejected px-3 py-1 border rounded transition-all duration-200 btn btn-outline btn-error">Rejected</button>
             </div>
         </div>
 
